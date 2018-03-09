@@ -1,1 +1,0 @@
-![m8m](https://github.com/matei-tm/garmin-m8m/blob/master/utils/icon.png)
