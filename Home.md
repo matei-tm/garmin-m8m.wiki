@@ -1,4 +1,4 @@
-Welcome to the garmin-m8m wiki!
+Welcome to the Blinking Owl Garmin watchface wiki!
 
 ![m8m](https://github.com/matei-tm/garmin-m8m/blob/master/m8m/screenshot/s81.png)
 
