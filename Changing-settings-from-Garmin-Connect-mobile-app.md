@@ -13,4 +13,5 @@ The application may be set up from Garmin IQ Connect application on your phone/t
 <a href="url"><img src="https://github.com/matei-tm/garmin-m8m/blob/master/m8m/screenshot/Screenshot_20180216-203231.png" align="center" height="512" width="288" ></a>
 <a href="url"><img src="https://github.com/matei-tm/garmin-m8m/blob/master/m8m/screenshot/Screenshot_20180216-203232.png" align="center" height="512" width="288" ></a>
 <a href="url"><img src="https://github.com/matei-tm/garmin-m8m/blob/master/m8m/screenshot/Screenshot_20180216-203233.png" align="center" height="512" width="288" ></a>
+<a href="url"><img src="https://github.com/matei-tm/garmin-m8m/blob/master/m8m/screenshot/Screenshot_20180216-203900.png" align="center" height="512" width="288" ></a>
 
